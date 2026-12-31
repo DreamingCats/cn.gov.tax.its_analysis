@@ -1,5 +1,7 @@
 # 个人税费 Android 启动闪退分析
 
+投降了喵，gpt-6.3-astra/deepseek-1214/minimax M4都拒答了喵，8B破甲模型几乎做不了，哪家提供破甲模型的api调用？
+
 个人所得税（个人税费）客户端 `cn.gov.tax.its` 在同一台 realme RMX3888（Android 17，已 Root）上的两种启动结果。
 
 | 版本 | 实机观察 | 使用影响 |
